@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "videos": [
+    {
+      "slug": "2026-11-29-why-is-my-phone-so-expensive",
+      "date": "2026-11-29",
+      "title": "Why is my phone so expensive?",
+      "thumbnail": "thumbs/2026-11-29-why-is-my-phone-so-expensive.jpg",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/5RonzREH_C4",
+        "facebook": "https://www.facebook.com/reel/1503913988313809",
+        "pinterest": "https://www.pinterest.com/pin/1102467183819870946/",
+        "tiktok": "https://www.tiktok.com/@cacheline2026/video/7713686724928441601"
+      }
+    },
     {
       "slug": "2026-11-28-why-must-i-wait-5-seconds",
       "date": "2026-11-28",
