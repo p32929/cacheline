@@ -1,6 +1,53 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "videos": [
+    {
+      "slug": "2026-11-28-why-must-i-wait-5-seconds",
+      "date": "2026-11-28",
+      "title": "Why must I wait 5 seconds?",
+      "thumbnail": "thumbs/2026-11-28-why-must-i-wait-5-seconds.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/FLMN5NoTk2c",
+        "instagram": "https://www.instagram.com/reel/DgRgxi3p6cJ/"
+      }
+    },
+    {
+      "slug": "2026-11-26-why-won-t-this-plug-fit-the-first-time",
+      "date": "2026-11-26",
+      "title": "Why won't this plug fit the first time?",
+      "thumbnail": "thumbs/2026-11-26-why-won-t-this-plug-fit-the-first-time.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/vcps7admB4E",
+        "instagram": "https://www.instagram.com/reel/DgNp44Fpg8a/",
+        "facebook": "https://www.facebook.com/reel/2254313301966333",
+        "threads": "https://www.threads.com/@cacheline2026/post/DgNsaQ6gvSZ"
+      }
+    },
+    {
+      "slug": "2026-11-26-holding-very-still",
+      "date": "2026-11-26",
+      "title": "Holding very still",
+      "thumbnail": "thumbs/2026-11-26-holding-very-still.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/rOkxep9KL10",
+        "instagram": "https://www.instagram.com/reel/DgNrhRXpp_v/",
+        "facebook": "https://www.facebook.com/reel/2628395317642648",
+        "threads": "https://www.threads.com/@cacheline2026/post/DgNuWHbgnqU"
+      }
+    },
+    {
+      "slug": "2026-11-26-try-again",
+      "date": "2026-11-26",
+      "title": "Try again",
+      "thumbnail": "thumbs/2026-11-26-try-again.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/IZGKPWOrvEg",
+        "tiktok": "https://www.tiktok.com/@cacheline2026/video/7712514253974244628",
+        "instagram": "https://www.instagram.com/reel/DgNgDU3JvX1/",
+        "facebook": "https://www.facebook.com/reel/1102616759497614",
+        "threads": "https://www.threads.com/@cacheline2026/post/DgNhXdjgtP8"
+      }
+    },
     {
       "slug": "2026-11-20-phone-in-rice-does-it-actually-work",
       "date": "2026-11-20",
